@@ -51,10 +51,3 @@ All configuration files are in `.config/`. Modify as needed:
 ## 🤝 Contributing
 
 Issues & PRs welcome!
-
-## 📄 License
-
-MIT
-```
-
----
