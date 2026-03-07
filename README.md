@@ -41,56 +41,6 @@ bash install.sh
 - **Dotfiles** (.config/) - Pre-configured settings for multiple applications
 - **Install Scripts** - Automated setup for fresh Arch installations
 
-### App Categories
-
-**Development & Terminals:**
-- Kitty (terminal emulator)
-- Neovim / VS Code (editors)
-- Git & development tools
-
-**Design & Media:**
-- GIMP, Krita (image editing)
-- Blender (3D)
-- Audacity (audio)
-
-**Productivity:**
-- File managers
-- Note-taking apps
-- Utilities & system tools
-
-## 📋 Requirements
-
-- **Arch Linux** (fresh install recommended)
-- Internet connection
-- Sudo access
-- ~2GB free disk space
-
-## 🛠️ Installation Breakdown
-
-The install script:
-1. Updates system packages
-2. Installs Hyprland & dependencies
-3. Installs pacman packages (from `pacman.txt`)
-4. Installs AUR packages (from `aur.txt`)
-5. Copies dotfiles to `~/.config/`
-
-## 🎨 Customization
-
-All configuration files are in `.config/`. Modify as needed:
-
-```
-~/.config/
-├── hypr/          # Hyprland configuration
-├── kitty/         # Terminal settings
-├── nvim/          # Neovim config
-└── [app-name]/    # Other application configs
-```
-
-**Common customizations:**
-- Hyprland keybinds: `.config/hypr/hyprlandrc`
-- Monitor setup: `.config/hypr/monitors.conf`
-- Application defaults: Edit `.config/[app]/config`
-
 ## 📚 Credits & Attribution
 
 This project is built on configurations and best practices from the Hyprland community. Special thanks to:
@@ -102,17 +52,6 @@ This project is built on configurations and best practices from the Hyprland com
 
 This is **not a single person's creation**, but rather a **curated collection** of community configurations adapted for creative workflows. If you recognize your config or notice attribution missing, please open an issue.
 
-## 🤝 Contributing
-
-Found improvements? Have suggestions?
-
-- **Issues**: Report bugs or suggest features
-- **Pull Requests**: Submit improvements or new configs
-- **Discussions**: Share your workflow optimizations
-
-## 📝 License
-
-MIT License - See LICENSE file for details
 
 ## ⚠️ Disclaimer
 
@@ -120,18 +59,3 @@ MIT License - See LICENSE file for details
 - Backup your existing configs before running the install script
 - Some configurations may conflict with existing setups
 - Use at your own risk
-
-## 🔗 Resources
-
-- [Hyprland Documentation](https://wiki.hyprland.org)
-- [Arch Linux Wiki](https://wiki.archlinux.org)
-- [AUR Package Search](https://aur.archlinux.org)
-
-## 📧 Questions?
-
-Open an issue on GitHub for questions or support.
-
----
-
-**Last Updated:** 2026
-**Maintainer:** sufiarh
