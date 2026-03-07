@@ -1,6 +1,6 @@
 # ArchStudio
 
-Custom Hyprland rice + automated setup script for creators (designers, developers, content creators)
+Custom Hyprland rice + automated setup script for creative workflows.
 
 ## 🎯 What is This?
 
