@@ -58,22 +58,3 @@ MIT
 ```
 
 ---
-
-## **UNTUK LINKEDIN (Form "Add Project"):**
-
-**Title:** 
-```
-ArchStudio - Custom Hyprland Rice for Creators
-```
-
-**Description:**
-```
-Custom Arch Linux + Hyprland configuration optimized for creative workflows. 
-Includes automated setup script, preconfigured creative apps, and modular dotfiles.
-
-One-liner installation. Fully customizable.
-```
-
-**URL:** 
-```
-https://github.com/sufiarh/archstudio
